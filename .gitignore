@@ -1,0 +1,7 @@
+# the source recordings are large and are deposited separately
+raw recordings/
+*.axgd
+
+__pycache__/
+*.pyc
+~$*
